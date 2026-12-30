@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: atodo
+Version: 0.1.0
+Summary: Agentic TODO executor powered by LangGraph + Ollama
+Requires-Python: >=3.11
+Requires-Dist: langgraph>=0.2
+Requires-Dist: langchain>=0.3
+Requires-Dist: langchain-ollama>=0.2
+Requires-Dist: langchain-core>=0.3

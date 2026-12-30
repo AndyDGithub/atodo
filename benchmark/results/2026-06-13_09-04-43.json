@@ -1,0 +1,24 @@
+[
+  {
+    "task_id": "t1_echo_file",
+    "task_complexity": "simple",
+    "model": "qwen2.5:7b",
+    "model_thinking": false,
+    "model_size_gb": 4.7,
+    "planning_enabled": false,
+    "agent_success": true,
+    "verified": true,
+    "total_time_s": 33.15,
+    "plan_time_s": 0.0,
+    "understand_time_s": 10.26,
+    "solve_time_s": 6.21,
+    "verify_time_s": 2.47,
+    "plan_steps": 1,
+    "total_commands": 3,
+    "failed_commands": 0,
+    "cmd_success_rate": 1.0,
+    "global_iterations": 1,
+    "quality": 1.0,
+    "error": null
+  }
+]

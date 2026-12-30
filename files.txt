@@ -1,0 +1,8 @@
+./atodo/files.txt
+./atodo/pyproject.toml
+./atodo/atodo.egg-info/top_level.txt
+./atodo/atodo.egg-info/entry_points.txt
+./atodo/atodo.egg-info/dependency_links.txt
+./atodo/atodo.egg-info/SOURCES.txt
+./atodo/atodo.egg-info/requires.txt
+./atodo/README.md
